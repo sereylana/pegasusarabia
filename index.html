@@ -3,238 +3,244 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pegasus Advisory | Governance, Capital &amp; Cross-Border Structuring</title>
-  <meta name="description" content="Pegasus Advisory (CR No. 146655-2, Kingdom of Bahrain) advises family enterprises, corporate boards, and asset owners across Bahrain, Saudi Arabia, and EMEA on governance, liquidity architecture, and cross-border trade structuring." />
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com" rel="stylesheet" />
+  <title>Pegasus Advisory | Governance, Capital & Cross-Border Structuring.</title>
+  <meta name="description" content="Pegasus Advisory — Preserving Order. Governing Growth. Anchoring Legacy. />
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+<link rel="icon" type="image/png" href="pegasus.png" />  
   <style>
-    :root {
-      --nammu-midnight: #0E1726;
-      --enzu-dark: #152136;
-      --namma-light: #F7F5F0;
-      --parchment-tint: #EFECE6;
-      --anki-gold: #B89758;
-      --anki-gold-soft: rgba(184, 151, 88, 0.30);
-      --slate-ink: #1C2430;
-      --muted-ink: #5A6472;
-      --border-hairline: rgba(14, 23, 38, 0.12);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--namma-light);
-      color: var(--slate-ink);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body { line-height: 1.65; font-weight: 400; }
-
-    /* Top Institutional Bar */
-    .top-bar {
-      background-color: var(--nammu-midnight);
-      color: var(--namma-light);
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      padding: 0.75rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--anki-gold-soft);
-    }
-    .top-bar span.gold { color: var(--anki-gold); }
-
-    /* Navigation & Logo Slot */
-    header.site-header {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 2.25rem 2rem 1.75rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--border-hairline);
-    }
-
-    .brand-lockup {
-      display: flex;
-      align-items: center;
-      gap: 1.15rem;
-      text-decoration: none;
-      color: var(--nammu-midnight);
-    }
-
-    .logo-frame {
-      width: 54px;
-      height: 54px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .logo-frame img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-      display: block;
-    }
-
-    .logo-fallback {
-      width: 50px;
-      height: 50px;
-      border: 1px solid var(--anki-gold);
-      background-color: var(--nammu-midnight);
-      color: var(--anki-gold);
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      display: none;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .brand-text { display: flex; flex-direction: column; }
-
-    .brand-name {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.55rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      line-height: 1.1;
-      color: var(--nammu-midnight);
-    }
-
-    .brand-sub {
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--muted-ink);
-      margin-top: 0.28rem;
-    }
-
-    nav.primary-nav { display: flex; gap: 2.25rem; align-items: center; }
-
-    nav.primary-nav a {
-      text-decoration: none;
-      color: var(--slate-ink);
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      transition: color 0.2s ease;
-    }
-    nav.primary-nav a:hover { color: var(--anki-gold); }
-
-    /* Main Container & Hero */
-    main { max-width: 1120px; margin: 0 auto; padding: 0 2rem; }
-
-    .hero { padding: 5.5rem 0 5rem; border-bottom: 1px solid var(--border-hairline); }
-
-    .eyebrow {
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--anki-gold);
-      margin-bottom: 1.25rem;
-    }
-
-    .hero h1 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.5rem, 4.8vw, 3.85rem);
-      font-weight: 500;
-      line-height: 1.12;
-      color: var(--nammu-midnight);
-      max-width: 860px;
-      margin-bottom: 1.75rem;
-    }
-
-    .hero p.lead {
-      font-size: 1.08rem;
-      color: var(--muted-ink);
-      max-width: 720px;
-      line-height: 1.75;
-      margin-bottom: 2.5rem;
-    }
-
-    .hero-actions { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
-
-    .btn-primary {
-      display: inline-block;
-      background-color: var(--nammu-midnight);
-      color: var(--namma-light);
-      text-decoration: none;
-      font-size: 0.76rem;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      padding: 1rem 2rem;
-      border: 1px solid var(--nammu-midnight);
-      transition: all 0.25s ease;
-    }
-    .btn-primary:hover {
-      background-color: var(--enzu-dark);
-      border-color: var(--anki-gold);
-      color: var(--anki-gold);
-    }
-
-    .btn-secondary {
-      display: inline-block;
-      background-color: transparent;
-      color: var(--nammu-midnight);
-      text-decoration: none;
-      font-size: 0.76rem;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      padding: 1rem 1.75rem;
-      border: 1px solid var(--border-hairline);
-      transition: all 0.25s ease;
-    }
-    .btn-secondary:hover { border-color: var(--nammu-midnight); }
+    :root { --nammu-midnight:#091932; --nammu-blue:#162A4B; --enzu-dark:#162338; --namma-light:#CDD1D7; --namma-gray:#B6BEC8; --anki-gold:#CC9F53; --white:#FFFFFF; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { background-color:var(--nammu-midnight); color:var(--white); font-family:'Nunito Sans',sans-serif; font-weight:300; line-height:1.75; -webkit-font-smoothing:antialiased; }
+    .container { max-width:1040px; margin:0 auto; padding:0 28px; }
+    header { padding:72px 0 44px; text-align:center; }
+    .dingir-wrap { width:190px; height:190px; margin:0 auto 12px; display:flex; align-items:center; justify-content:center; }
+    .brand-eyebrow { font-size:12px; font-weight:600; letter-spacing:0.34em; text-transform:uppercase; color:var(--anki-gold); }
+    .hero { padding:32px 0 84px; text-align:center; max-width:780px; margin:0 auto; }
+    h1 { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(36px,5vw,54px); font-weight:400; line-height:1.18; color:var(--white); margin-bottom:26px; }
+    .gold-rule { width:72px; height:1px; background-color:var(--anki-gold); margin:0 auto 28px; }
+    .hero-sub { font-size:16px; color:var(--namma-light); max-width:650px; margin:0 auto; line-height:1.85; }
+    section { padding:72px 0; border-top:1px solid rgba(205,209,215,0.14); }
+    .section-label { font-size:11px; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:12px; display:block; }
+    .section-heading { font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:400; color:var(--white); margin-bottom:40px; }
+    .engagements-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .engagement-card { background-color:var(--enzu-dark); border:1px solid rgba(204,159,83,0.24); padding:36px 28px; display:flex; flex-direction:column; justify-content:space-between; transition:border-color 0.25s ease,transform 0.25s ease; cursor:pointer; }
+    .engagement-card:hover { border-color:var(--anki-gold); transform:translateY(-2px); }
+    .card-num { font-size:11px; font-weight:700; letter-spacing:0.24em; color:var(--anki-gold); margin-bottom:14px; display:block; }
+    .card-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:400; color:var(--white); margin-bottom:6px; }
+    .card-division { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:18px; display:block; }
+    .card-desc { font-size:14.5px; color:var(--namma-light); margin-bottom:28px; line-height:1.75; }
+    .card-action { font-size:11px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; color:var(--anki-gold); display:inline-flex; align-items:center; gap:8px; }
+    .profile-grid { display:grid; grid-template-columns:1.2fr 0.8fr; gap:48px; align-items:start; }
+    .profile-copy p { color:var(--namma-light); font-size:15.5px; margin-bottom:20px; line-height:1.85; }
+    .profile-meta { background-color:var(--enzu-dark); border-left:2px solid var(--anki-gold); padding:28px; }
+    .meta-item { margin-bottom:20px; }
+    .meta-item:last-child { margin-bottom:0; }
+    .meta-title { font-size:10.5px; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:4px; }
+    .meta-val { font-size:14px; color:var(--namma-light); }
+    .notes-list { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .note-card { border-top:1px solid rgba(204,159,83,0.35); padding-top:22px; cursor:pointer; }
+    .note-date { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:10px; display:block; }
+    .note-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:400; color:var(--white); margin-bottom:12px; line-height:1.3; }
+    .note-excerpt { font-size:14px; color:var(--namma-light); margin-bottom:16px; }
+    footer { border-top:1px solid rgba(205,209,215,0.14); padding:60px 0 68px; text-align:center; }
+    .motto { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:23px; color:var(--anki-gold); margin-bottom:24px; text-transform:none; }
+    .footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:28px; margin-bottom:26px; }
+    .footer-links a { color:var(--namma-light); text-decoration:none; font-size:11.5px; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; transition:color 0.2s ease; }
+    .footer-links a:hover { color:var(--anki-gold); }
+    .footer-legal { font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--namma-gray); line-height:1.9; }
+    .modal-backdrop { position:fixed; inset:0; background:rgba(5,13,27,0.86); display:none; align-items:center; justify-content:center; padding:24px; z-index:1000; }
+    .modal-backdrop.active { display:flex; }
+    .modal-box { background-color:var(--nammu-blue); border:1px solid var(--anki-gold); max-width:580px; width:100%; max-height:90vh; overflow-y:auto; padding:42px 38px; position:relative; }
+    .modal-close { position:absolute; top:20px; right:24px; background:none; border:none; color:var(--namma-light); font-size:24px; cursor:pointer; line-height:1; }
+    .modal-close:hover { color:var(--anki-gold); }
+    .modal-eyebrow { font-size:11px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:10px; display:block; }
+    .modal-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:400; color:var(--white); margin-bottom:12px; }
+    .modal-cr { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:20px; display:block; }
+    .modal-body { font-size:15px; color:var(--namma-light); margin-bottom:26px; line-height:1.8; }
+    .form-prompt { font-size:13px; color:var(--white); margin-bottom:16px; }
+    .form-group { margin-bottom:14px; }
+    .form-group input,.form-group textarea { width:100%; background-color:var(--nammu-midnight); border:1px solid rgba(205,209,215,0.28); padding:13px 16px; color:var(--white); font-family:'Nunito Sans',sans-serif; font-size:14px; outline:none; }
+    .form-group input:focus,.form-group textarea:focus { border-color:var(--anki-gold); }
+    .btn-gold { background-color:transparent; border:1px solid var(--anki-gold); color:var(--anki-gold); padding:13px 28px; font-family:'Nunito Sans',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; cursor:pointer; transition:all 0.2s ease; width:100%; }
+    .btn-gold:hover { background-color:var(--anki-gold); color:var(--nammu-midnight); }
+    .direct-email { margin-top:16px; text-align:center; font-size:12px; color:var(--namma-gray); }
+    .direct-email a { color:var(--anki-gold); text-decoration:none; }
+    @media (max-width:840px) { .engagements-grid,.profile-grid,.notes-list { grid-template-columns:1fr; } .modal-box { padding:34px 24px; } }
   </style>
 </head>
 <body>
-
-  <div class="top-bar">
-    <span>Pegasus Advisory &bull; <span class="gold">CR No. 146655&ndash;2</span></span>
-    <span>Kingdom of Bahrain &bull; Saudi Arabia &bull; EMEA</span>
-  </div>
-
-  <header class="site-header">
-    <a href="#" class="brand-lockup">
-      <div class="logo-frame">
-        <!-- Place pegasus-logo.png (or .svg) in your GitHub root folder -->
-        <img src="pegasus-logo.png" alt="Pegasus Advisory Crest" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="logo-fallback">PA</div>
+  <div class="container">
+    <header>
+      <div class="dingir-wrap" aria-label="Sumerian Dingir Emblem">
+<img src="dingir.png" alt="Hasan Alshawi Emblem" style="width:100%; height:100%; object-fit:contain;" />
       </div>
-      <div class="brand-text">
-        <span class="brand-name">Pegasus Advisory</span>
-        <span class="brand-sub">Governance &bull; Capital &bull; Structuring</span>
-      </div>
-    </a>
-    <nav class="primary-nav">
-      <a href="#mandates">Mandates</a>
-      <a href="#principal">Principal</a>
-      <a href="#briefings">Briefings</a>
-      <a href="#correspondence">Correspondence</a>
-    </nav>
-  </header>
+      <div class="brand-eyebrow">Hasan Alshawi</div>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="eyebrow">Principal Institutional Advisory &bull; Manama</div>
-      <h1>Preserving Order. Governing Growth. Anchoring Legacy.</h1>
-      <p class="lead">
-        Advising family enterprises, corporate boards, and institutional asset owners across Bahrain, Saudi Arabia, and EMEA on multi-generational governance, liquidity architecture, and cross-border trade structuring.
-      </p>
-      <div class="hero-actions">
-        <a href="#correspondence" class="btn-primary">Initiate Correspondence</a>
-        <a href="#mandates" class="btn-secondary">Explore Advisory Mandates</a>
+    <div class="hero">
+      <h1>Governance, Capital & Cross-Border Structuring.</h1>
+      <div class="gold-rule"></div>
+      <p class="hero-sub">Advising family enterprises, corporate boards, and institutional asset owners on multi-generational governance, liquidity architecture, and cross-border trade structuring across Bahrain, Saudi Arabia, and EMEA.</p>
+    </div>
+
+    <section id="engagements">
+      <span class="section-label">Mandates &amp; Divisions</span>
+      <h2 class="section-heading">Core Engagements</h2>
+      <div class="engagements-grid">
+        <div class="engagement-card" onclick="openModal('advisory')">
+          <div>
+            <span class="card-num">01 / BOARD & FAMILY GOVERNANCE</span>
+            <h3 class="card-title">Governance Frameworks</h3>
+            <span class="card-division">CR No. 146655–2 • Bahrain</span>
+            <p class="card-desc">Decision charters, succession architecture, and shareholder alignment protocols for multi-generational family enterprises.</p>
+          </div>
+          <span class="card-action">Inquire &rarr;</span>
+        </div>
+        <div class="engagement-card" onclick="openModal('optimization')">
+          <div>
+            <span class="card-num">02 / LIQUIDITY & TREASURY</span>
+            <h3 class="card-title">Capital Architecture</h3>
+            <span class="card-division">CR No. 146655–2 • Bahrain</span>
+            <p class="card-desc">Working-capital resilience, multi-jurisdictional banking lines, and capital protection structures across regional economic cycles.</p>
+          </div>
+          <span class="card-action">Inquire &rarr;</span>
+        </div>
+
+        <div class="engagement-card" onclick="openModal('curation')">
+          <div>
+            <span class="card-num">03 / TRADE & COUNTERPARTY RISK</span>
+            <h3 class="card-title">Cross-Border Structuring</h3>
+            <span class="card-division">CR No. 146655–2 • Bahrain</span>
+            <p class="card-desc">Complex trade finance facilities, risk mitigation frameworks, and regional market entry structuring across the GCC and EMEA.</p>
+          </div>
+          <span class="card-action">Inquire &rarr;</span>
+        </div>
       </div>
     </section>
+
+    <section id="principal">
+      <span class="section-label">Principal Profile</span>
+      <h2 class="section-heading">Institutional Rigor, Discreet Execution</h2>
+      <div class="profile-grid">
+        <div class="profile-copy">
+          <p>Hasan Alshawi brings over twelve years of institutional corporate and transaction banking experience across EMEA and the Gulf, having co-structured landmark cross-border trade facilities exceeding $2B and overseen multi-billion-euro corporate credit portfolios across energy, infrastructure, and real estate.</p>
+        </div>
+        <div class="profile-meta">
+          <div class="meta-item"><div class="meta-title">Jurisdictions</div><div class="meta-val">Based in the Kingdom of Bahrain &bull; Available across Saudi Arabia &amp; the GCC</div></div>
+          <div class="meta-item"><div class="meta-title">Academic Foundation</div><div class="meta-val">Graduate &amp; Undergraduate Degrees in Finance and Multinational Commerce (United States)</div></div>
+          <div class="meta-item"><div class="meta-title">Direct Channels</div><div class="meta-val">advisory@pegasusarabia.com</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="perspectives">
+      <span class="section-label">Perspectives</span>
+      <h2 class="section-heading">Notes on Order &amp; Stewardship</h2>
+      <div class="notes-list">
+        <div class="note-card" onclick="openModal('note1')">
+          <span class="note-date">Note I &bull; Governance</span>
+          <h3 class="note-title">Architecture Before Scale</h3>
+          <p class="note-excerpt">Why family enterprises preserve capital only when decision charters precede generational expansion.</p>
+          <span class="card-action">Read Note &rarr;</span>
+        </div>
+        <div class="note-card" onclick="openModal('note2')">
+          <span class="note-date">Note II &bull; Capital</span>
+          <h3 class="note-title">Liquidity as Quiet Leverage</h3>
+          <p class="note-excerpt">Lessons from cross-border trade structuring on maintaining working-capital resilience through regional cycles.</p>
+          <span class="card-action">Read Note &rarr;</span>
+        </div>
+        <div class="note-card" onclick="openModal('note3')">
+          <span class="note-date">Note III &bull; Cross-Border Risk</span>
+          <h3 class="note-title">Discipline Across Jurisdictions</h3>
+          <p class="note-excerpt">Structuring resilient counterparty and trade frameworks between Gulf family groups and international institutions.</p>
+          <span class="card-action">Read Note &rarr;</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="motto">Pegasus Advisory</div>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/halshawi" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/pegasusadvisory" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:advisory@pegasusarabia.com">advisory@pegasusarabia.com</a>
+      </div>
+      <div class="footer-legal">
+        CR No. 146655-2 &bull; Kingdom of Bahrain<br>
+        &copy; © 2027 Pegasus Advisory. All Rights Reserved.
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModalOnBg(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <span class="modal-eyebrow" id="mEyebrow"></span>
+      <h3 class="modal-title" id="mTitle"></h3>
+      <span class="modal-cr" id="mCr"></span>
+      <div class="modal-body" id="mBody"></div>
+      <div id="mFormArea">
+        <p class="form-prompt" id="mPrompt"></p>
+        <form onsubmit="submitInquiry(event)">
+          <div class="form-group"><input type="text" id="inqName" placeholder="Full Name" required /></div>
+          <div class="form-group"><input type="email" id="inqEmail" placeholder="Corporate or Secure Email" required /></div>
+          <div class="form-group"><textarea id="inqMsg" rows="3" placeholder="Brief Mandate or Project Scope" required></textarea></div>
+          <button type="submit" class="btn-gold" id="mBtnText">Connect</button>
+        </form>
+        <div class="direct-email">Direct correspondence: <a id="mDirectMail" href="mailto:contact@halshawi.com">contact@halshawi.com</a></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let activeRecipient = 'contact@halshawi.com';
+    let activeSubject = 'Inquiry — halshawi.com';
+    const modalData = {
+      advisory: { eyebrow: '01 / Principal Advisory', title: 'Pegasus Advisory', cr: 'CR No. 146655–2 • Kingdom of Bahrain', body: 'Bespoke strategic and governance counsel for principal family offices and institutional asset owners—covering board architecture, capital preservation, and cross-border trade and debt structuring across Bahrain and Saudi Arabia.', prompt: 'Please enter your credentials below for confidential strategic counsel.', btn: 'Connect', email: 'contact@halshawi.com', subject: 'Principal Advisory Inquiry — Pegasus Advisory', showForm: true },
+      optimization: { eyebrow: '02 / Asset Optimization', title: 'Surface Intelligence', cr: 'Hasan Alshawi Est. • CR No. 146655–1 • Kingdom of Bahrain', body: 'Architectural color consultation, interior and exterior coating systems, seamless epoxy flooring, and elastomeric waterproofing delivered across private villas and commercial buildings in Bahrain.', prompt: 'Please submit your details below to arrange a site consultation or project estimate.', btn: 'Request', email: 'projects@halshawi.com', subject: 'Project Inquiry — Surface Intelligence', showForm: true },
+      curation: { eyebrow: '03 / Portfolio Curation', title: 'Oeuvre', cr: 'Hasan Alshawi Est. • CR No. 146655–1 • Kingdom of Bahrain', body: 'Transnational procurement, conscious furnishings, artisan objects, biophilic elements, and physical asset logistics curated for private residences and principal portfolios.', prompt: 'Please submit your details below to request a private sourcing consultation.', btn: 'Schedule', email: 'contact@halshawi.com', subject: 'Portfolio Curation Inquiry — Oeuvre', showForm: true },
+      note1: { eyebrow: 'Perspectives • Note I', title: 'Architecture Before Scale', cr: 'Governance & Continuity', body: '<p style="margin-bottom:16px;">Growth rarely breaks a family enterprise; ambiguity does. When operating companies expand across borders or prepare for generational transition without clear decision charters, capital becomes reactive.</p><p>True stewardship begins by separating ownership oversight from daily execution—establishing clear reserve policies, credit discipline, and calm governance before committing new capital.</p>', showForm: false },
+      note2: { eyebrow: 'Perspectives • Note II', title: 'Liquidity as Quiet Leverage', cr: 'Capital & Trade Structuring', body: '<p style="margin-bottom:16px;">Across Gulf markets, balance-sheet strength is measured not merely by asset value, but by unencumbered working-capital velocity.</p><p>Structuring trade facilities, supplier terms, and milestone collections with banking-grade precision protects principals from forced decisions and preserves optionality when regional opportunities emerge.</p>', showForm: false },
+      note3: { eyebrow: 'Perspectives • Note III', title: 'Stewardship of Physical Assets', cr: 'Built Environment', body: '<p style="margin-bottom:16px;">In the Gulf climate, extreme thermal cycles, UV exposure, and coastal humidity test every exterior envelope and interior surface.</p><p>Treating finishes as technical protection rather than cosmetic decoration—combining disciplined substrate preparation with calibrated mineral palettes—extends asset life and preserves architectural quietude.</p>', showForm: false }
+    };
+    function openModal(key) {
+      const d = modalData[key];
+      document.getElementById('mEyebrow').textContent = d.eyebrow;
+      document.getElementById('mTitle').textContent = d.title;
+      document.getElementById('mCr').textContent = d.cr;
+      document.getElementById('mBody').innerHTML = d.body;
+      const formArea = document.getElementById('mFormArea');
+      if (d.showForm) {
+        formArea.style.display = 'block';
+        document.getElementById('mPrompt').textContent = d.prompt;
+        document.getElementById('mBtnText').textContent = d.btn;
+        activeRecipient = d.email;
+        activeSubject = d.subject;
+        const mailLink = document.getElementById('mDirectMail');
+        mailLink.textContent = d.email;
+        mailLink.href = 'mailto:' + d.email;
+      } else {
+        formArea.style.display = 'none';
+      }
+      document.getElementById('modalBackdrop').classList.add('active');
+    }
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('active');
+    }
+    function closeModalOnBg(e) {
+      if (e.target.id === 'modalBackdrop') closeModal();
+    }
+    function submitInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('inqName').value;
+      const email = document.getElementById('inqEmail').value;
+      const msg = document.getElementById('inqMsg').value;
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nInquiry:\n${msg}`);
+      window.location.href = `mailto:${activeRecipient}?subject=${encodeURIComponent(activeSubject)}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
