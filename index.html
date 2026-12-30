@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pegasus Advisory | Governance, Capital &amp; Cross-Border Structuring</title>
+  <meta name="description" content="Pegasus Advisory (CR No. 146655-2, Kingdom of Bahrain) advises family enterprises, corporate boards, and asset owners across Bahrain, Saudi Arabia, and EMEA on governance, liquidity architecture, and cross-border trade structuring." />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --nammu-midnight: #0E1726;
+      --enzu-dark: #152136;
+      --namma-light: #F7F5F0;
+      --parchment-tint: #EFECE6;
+      --anki-gold: #B89758;
+      --anki-gold-soft: rgba(184, 151, 88, 0.30);
+      --slate-ink: #1C2430;
+      --muted-ink: #5A6472;
+      --border-hairline: rgba(14, 23, 38, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--namma-light);
+      color: var(--slate-ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body { line-height: 1.65; font-weight: 400; }
+
+    /* Top Institutional Bar */
+    .top-bar {
+      background-color: var(--nammu-midnight);
+      color: var(--namma-light);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 0.75rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--anki-gold-soft);
+    }
+    .top-bar span.gold { color: var(--anki-gold); }
+
+    /* Navigation & Logo Slot */
+    header.site-header {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.25rem 2rem 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      text-decoration: none;
+      color: var(--nammu-midnight);
+    }
+
+    .logo-frame {
+      width: 54px;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-frame img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback {
+      width: 50px;
+      height: 50px;
+      border: 1px solid var(--anki-gold);
+      background-color: var(--nammu-midnight);
+      color: var(--anki-gold);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-text { display: flex; flex-direction: column; }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.1;
+      color: var(--nammu-midnight);
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted-ink);
+      margin-top: 0.28rem;
+    }
+
+    nav.primary-nav { display: flex; gap: 2.25rem; align-items: center; }
+
+    nav.primary-nav a {
+      text-decoration: none;
+      color: var(--slate-ink);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+    nav.primary-nav a:hover { color: var(--anki-gold); }
+
+    /* Main Container & Hero */
+    main { max-width: 1120px; margin: 0 auto; padding: 0 2rem; }
+
+    .hero { padding: 5.5rem 0 5rem; border-bottom: 1px solid var(--border-hairline); }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.5rem, 4.8vw, 3.85rem);
+      font-weight: 500;
+      line-height: 1.12;
+      color: var(--nammu-midnight);
+      max-width: 860px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero p.lead {
+      font-size: 1.08rem;
+      color: var(--muted-ink);
+      max-width: 720px;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--nammu-midnight);
+      color: var(--namma-light);
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 1rem 2rem;
+      border: 1px solid var(--nammu-midnight);
+      transition: all 0.25s ease;
+    }
+    .btn-primary:hover {
+      background-color: var(--enzu-dark);
+      border-color: var(--anki-gold);
+      color: var(--anki-gold);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--nammu-midnight);
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 1rem 1.75rem;
+      border: 1px solid var(--border-hairline);
+      transition: all 0.25s ease;
+    }
+    .btn-secondary:hover { border-color: var(--nammu-midnight); }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>Pegasus Advisory &bull; <span class="gold">CR No. 146655&ndash;2</span></span>
+    <span>Kingdom of Bahrain &bull; Saudi Arabia &bull; EMEA</span>
+  </div>
+
+  <header class="site-header">
+    <a href="#" class="brand-lockup">
+      <div class="logo-frame">
+        <!-- Place pegasus-logo.png (or .svg) in your GitHub root folder -->
+        <img src="pegasus-logo.png" alt="Pegasus Advisory Crest" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="logo-fallback">PA</div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">Pegasus Advisory</span>
+        <span class="brand-sub">Governance &bull; Capital &bull; Structuring</span>
+      </div>
+    </a>
+    <nav class="primary-nav">
+      <a href="#mandates">Mandates</a>
+      <a href="#principal">Principal</a>
+      <a href="#briefings">Briefings</a>
+      <a href="#correspondence">Correspondence</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Principal Institutional Advisory &bull; Manama</div>
+      <h1>Preserving Order. Governing Growth. Anchoring Legacy.</h1>
+      <p class="lead">
+        Advising family enterprises, corporate boards, and institutional asset owners across Bahrain, Saudi Arabia, and EMEA on multi-generational governance, liquidity architecture, and cross-border trade structuring.
+      </p>
+      <div class="hero-actions">
+        <a href="#correspondence" class="btn-primary">Initiate Correspondence</a>
+        <a href="#mandates" class="btn-secondary">Explore Advisory Mandates</a>
+      </div>
+    </section>
